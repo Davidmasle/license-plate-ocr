@@ -1,0 +1,14 @@
+[
+  {
+    "plate_text": "H35BM197",
+    "raw_text": "H35 BM197",
+    "confidence": 0.5709683404503213,
+    "bbox": [
+      507,
+      885,
+      685,
+      931
+    ],
+    "crop_path": "results/plate_0.jpg"
+  }
+]
